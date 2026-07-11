@@ -6,67 +6,71 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Najee Ullah</title>
   <meta name="description"
-    content="Portfolio of Najee Ullah — Game developer crafting immersive digital experiences." />
+    content="Portfolio of Najee Ullah — indie game developer crafting immersive digital experiences." />
   <link rel="canonical" href="https://www.najeeullah.com/" />
-  <link rel="icon" href="/Assets/Icons/n-gold.svg" type="image/png">
+  <link rel="icon" href="Assets/Icons/n-gold.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
   <!-- Header -->
   <header class="site-header">
-    <a href="#home" class="header-name">NAJEEULLAH</a>
+    <a href="#home" class="header-brand">
+      <img src="Assets/Icons/n-gold.svg" alt="N Logo" class="header-logo" style="height: 24px; width: auto; vertical-align: middle;">
+    </a>
 
     <nav class="header-nav">
       <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#games">Games</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
 
     <div class="header-right">
-      <button id="themeToggle" class="theme-button">
-        <img id="themeIcon" src="/Assets/Icons/light-dark-mode-flat.svg" alt="Toggle theme">
+      <button id="themeToggle" class="theme-button" aria-label="Toggle color theme">
+        <img id="themeIcon" src="Assets/Icons/light-dark-mode-flat.svg" alt="">
       </button>
       <a href="Assets/najeeullah_resume.pdf" target="_blank" class="header-cv">CV</a>
     </div>
   </header>
 
+
   <!-- Hero -->
   <section class="hero" id="home">
-    <p class="hero-sub">Game Developer</p>
+
+    <div class="hero-eyebrow">
+      <span class="dot"></span>
+      <p class="hero-sub mono">Available for freelance &amp; collab work</p>
+    </div>
+
     <h1 class="hero-name">
       <span>NAJEE</span>
       <span>ULLAH</span>
     </h1>
     <p class="hero-desc">
-      Hi, I'm Najee — an indie game developer.
+      Hi, I'm Najee Ullah, I have a bachelor in Computer Science and am working on random cool projects
     </p>
     <div class="hero-actions">
       <a href="#projects" class="btn-primary">View Projects</a>
       <a href="#contact" class="btn-secondary">Contact Me</a>
     </div>
 
-    <!-- Stats -->
-    <div class="hero-stats">
-      <div class="stat">
-        <span class="stat-num" id="statProjects">—</span>
-        <span class="stat-label">Projects</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num" id="statTech">—</span>
-        <span class="stat-label">Technologies</span>
-      </div>
-    </div>
+    <a href="unannounced.html" class="hero-teaser">
+      <span class="dot"></span>
+      <span>Something new is in development</span>
+      <span class="hero-teaser-arrow">&rarr;</span>
+    </a>
+
+    
   </section>
 
-  <!-- Divider -->
   <div class="section-divider"></div>
 
   <!-- Skills -->
   <section class="section skills-section" id="skills">
-    <span class="section-label">01 — Skills</span>
-    <h2 class="section-title">What I Work With</h2>
+    <span class="section-label">// Toolkit</span>
+    <h2 class="section-title">What I Build With</h2>
     <div class="skills-grid">
       <div class="skill-box">
         <h3>Tools</h3>
@@ -78,8 +82,31 @@
       </div>
       <div class="skill-box interests-box">
         <h3>Interests</h3>
-        <div id="interestsList"></div>
+        <div id="interestsList" class="grid-list"></div>
       </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Games -->
+  <section class="section" id="games">
+    <span class="section-label">// On Steam</span>
+    <h2 class="section-title">Games</h2>
+    <div id="gamesGrid" class="projects-grid">
+      <a href="unannounced.html" class="project-card game-card">
+        <div class="game-card-visual">
+          <span class="game-card-badge">
+            <span class="dot"></span>
+            <span>Coming Soon</span>
+          </span>
+        </div>
+        <div class="content">
+          <h3>Untitled Project</h3>
+          <p>My first Steam game currently in development.</p>
+          <span class="github-link">View &rarr;</span>
+        </div>
+      </a>
     </div>
   </section>
 
@@ -87,7 +114,7 @@
 
   <!-- Projects -->
   <section class="section" id="projects">
-    <span class="section-label">02 — Work</span>
+    <span class="section-label">// Selected Work</span>
     <h2 class="section-title">Projects</h2>
     <div id="projectsGrid" class="projects-grid"></div>
   </section>
@@ -96,31 +123,24 @@
 
   <!-- Contact -->
   <section class="section" id="contact">
-    <span class="section-label">03 — Contact</span>
+    <span class="section-label">// Get in Touch</span>
     <h2 class="section-title">Let's Talk</h2>
     <p class="contact-intro">Open to collaborations, freelance work, and interesting projects.</p>
 
     <div class="contact-layout">
       <div class="email-section">
         <h3>Email</h3>
-        <div class="email-wrapper">
-          <p class="email-address" id="emailAddress">info@najeeullah.com</p>
-          <img src="Assets/Icons/copy.svg" alt="Copy Email" id="copyEmailIcon" class="copy-icon">
-          <span id="copyTooltip" class="copy-tooltip">Copied!</span>
-        </div>
-        <a href="mailto:info@najeeullah.com" class="btn-primary">Send Email</a>
-      </div>
-
-      <div class="social-container">
-        <h3>Socials</h3>
-        <div id="socialGrid" class="social-grid"></div>
+        <a href="mailto:hi@najeeullah.com" class="btn-primary">Send Email</a>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
   <footer>
-    <p>© 2026 Najee Ullah · najeeullah.com</p>
+    <div class="footer-inner">
+      <p>© 2026 Najee Ullah · najeeullah.com</p>
+      <div id="socialGrid" class="footer-socials"></div>
+    </div>
   </footer>
 
   <script src="script.js"></script>
@@ -132,16 +152,14 @@
     loadProjects();
     loadSocials();
 
-    // Set project count dynamically
+    // Set stats dynamically
     fetch("data.json")
       .then(r => r.json())
       .then(d => {
-        const el = document.getElementById("projectCount");
         const projects = document.getElementById("statProjects");
         const tech = document.getElementById("statTech");
-        if (el) el.textContent = d.projects.length + "+";
         if (projects) projects.textContent = d.projects.length + "+";
-        if (tech) tech.textContent = (d.tools.length) + "+";
+        if (tech) tech.textContent = d.tools.length + "+";
       });
   </script>
 </body>

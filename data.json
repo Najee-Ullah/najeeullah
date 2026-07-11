@@ -32,22 +32,27 @@
 "socials":[
   {    
       "name": "LinkedIn",
-      "icon": "./Assets/Icons/linkedin.svg",
+      "icon": "./Assets/Icons/linkin.svg",
       "link": "http://www.linkedin.com/in/najee-ullah-9a1bb227b"
-  },
-  {    
-      "name": "Itch.io",
-      "icon": "./Assets/Icons/itch.svg",
-      "link": "https://najeeullah1.itch.io/"
   },
   {    
       "name": "Github",
       "icon": "./Assets/Icons/github.svg",
       "link": "https://github.com/Najee-Ullah"
+  },
+  {    
+      "name": "Patreon",
+      "icon": "./Assets/Icons/patreon.svg",
+      "link": "https://www.patreon.com/c/najee_ullah"
+  },
+  {    
+      "name": "Discord",
+      "icon": "./Assets/Icons/discord.svg",
+      "link": "https://discord.gg/EzTT5h8J7"
   }
 ],
   "interests": [
-    "Video Game Development",
+    "Game Development Documentaries",
     "Witcher",
     "Books"
   ],
@@ -57,7 +62,7 @@
     "Photoshop",
     "Git & GitHub",
     "Aseprite",
-    "Audacity",
+    "FMOD",
     "Blender"
   ],
   "development": [
@@ -65,8 +70,6 @@
     "C++",
     "JavaScript",
     "HTML",
-    "CSS",
-    "MySQL",
-    "Git"
+    "CSS"
   ]
 }

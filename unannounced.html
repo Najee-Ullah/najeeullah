@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coming Soon — Najee Ullah</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="Assets/Icons/n-gold.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .teaser-page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 6%;
+      position: relative;
+      z-index: 1;
+    }
+
+    .teaser-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .teaser-eyebrow .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 12px var(--gold);
+      animation: pulse-dot 2s ease-in-out infinite;
+    }
+
+    .teaser-title {
+      font-family: 'Anton', sans-serif;
+      font-size: clamp(48px, 10vw, 96px);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      line-height: 0.95;
+      margin-bottom: 24px;
+      background: linear-gradient(120deg, var(--gold-bright) 20%, var(--amber) 80%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .teaser-desc {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 460px;
+      line-height: 1.7;
+      margin-bottom: 44px;
+    }
+
+    .teaser-back {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .teaser-back:hover {
+      color: var(--gold-bright);
+      border-color: var(--gold);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="teaser-page">
+    <div class="teaser-eyebrow">
+      <span class="dot"></span>
+      <p class="hero-sub mono">Unannounced</p>
+    </div>
+
+    <h1 class="teaser-title">Coming Soon</h1>
+    <p class="teaser-desc">
+      Something approaches from the dark.
+    </p>
+
+    <a href="index.html" class="teaser-back">&larr; Back to Home</a>
+  </div>
+</body>
+
+</html>
