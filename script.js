@@ -67,8 +67,13 @@ async function loadInterests() {
     interests.forEach(interest => {
       const card = document.createElement("div");
       card.classList.add("home-card");
-      card.innerHTML = `
-      <p class="interest-text">${interest}</p>`
+
+       // Check if the current interest is "Books"
+      if (interest.toLowerCase() === 'books') {
+        card.innerHTML = `<p class="interest-text"><a href="https://www.goodreads.com/najeeullah" class="interest-link" style="color: #FFD700; text-decoration: none;">${interest}</a></p>`;
+      } else {
+        card.innerHTML = `<p class="interest-text">${interest}</p>`;
+      }
 
       container.appendChild(card);
     });
