@@ -1,6 +1,13 @@
 {
   "projects":[
   {
+    "name": "Hospital Information Management System",
+    "image": "./Assets/Images/hims.png",
+    "description": "My Capstone project, a healthcare information management system with real-time voice-based medical record generation and AI-assisted SOAP note creation.",
+    "link": "https://github.com/Hospital-Information-Management-System/Capstone",
+    "gitlink": "https://github.com/Hospital-Information-Management-System/Project-Code"
+  },
+  {
     "name": "Cooked",
     "image": "./Assets/Images/Cooked-Capsule.jpg",
     "description": "Core programming practice project",
@@ -48,12 +55,16 @@
   {    
       "name": "Discord",
       "icon": "./Assets/Icons/discord.svg",
-      "link": "https://discord.gg/EzTT5h8J7"
+      "link": "https://discord.gg/9UBMReDmjB"
+  },
+  {    
+      "name": "Goodreads",
+      "icon": "./Assets/Icons/goodreads.svg",
+      "link": " https://www.goodreads.com/najeeullah"
   }
 ],
   "interests": [
     "Game Development Documentaries",
-    "Witcher",
     "Books"
   ],
   "tools": [
@@ -68,6 +79,7 @@
   "development": [
     "C#",
     "C++",
+    "Python",
     "JavaScript",
     "HTML",
     "CSS"
