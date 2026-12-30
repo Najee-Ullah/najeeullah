@@ -99,10 +99,20 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 200px 5% 60px;
+  padding: 80px 5% 30px;
   background: url('Assets/Images/dunes.jpg') center / cover no-repeat;
 }
-
+.hero-photo {
+  align-self: flex-start;
+  width: clamp(130px, 24vh, 220px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center top;   
+  border-radius: 50%;
+  border: 3px solid var(--gold);
+  box-shadow: 0 0 24px rgba(232, 169, 59, 0.35);
+  margin-bottom: 24px;
+}
 .hero-name {
   display: flex;
   flex-direction: column;
@@ -421,7 +431,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-
   .header-nav { display: none; }
   .header-right { margin-left: auto; }
 
-  .hero { padding: 100px 6% 40px; background-position: 70% center; }
+  .hero { padding: 80px 6% 40px; background-position: 70% center; }
+  .hero-photo { width: 140px; margin-bottom: 20px; }
+  .hero-name { margin-bottom: 28px; }
 
   .section { padding: 76px 6%; }
 
